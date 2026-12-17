@@ -44,8 +44,11 @@ public class DBConnectionHandler {
 		int MyDBPort,
 		String MyDBName,
 		String MyDBUser,
-		String MyDBPass) 
-	{
+		char[] MyDBPass) {
+
+		dbUser = MyDBUser;
+		dbPass = MyDBPass;
+
 		if (null == MyDBDriver) {
 			// TODO: ???
 		} else {
