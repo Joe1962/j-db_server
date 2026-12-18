@@ -1,5 +1,7 @@
 CHANGELOG for j_db_server:
 
+261218
+* DBConnectionHandler: imports cleanup.
 261217
 	DBConnectionHandler constructor: (BUG) Now sets local variables from parameters.
 	DBConnectionHandler constructor: parameter dbPass is now char[].
